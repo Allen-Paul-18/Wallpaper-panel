@@ -1,0 +1,19 @@
+# wallpapers
+wallpapers/
+
+# Generated thumbnails
+thumbnails_cache/
+
+# config
+config.json
+
+# PyInstaller
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
